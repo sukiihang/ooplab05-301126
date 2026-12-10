@@ -207,3 +207,10 @@ public class PaladinClass implements Paladin{
         IO.println("heal");
     }
 }
+
+/*
+ * PaladinClass()
+ * Preconditions - ไม่มี
+ * Postconditions - สร้างออบเจกต์ PaladinClass ใหม่
+ * Side Effects - กำหนดค่าเริ่มต้น Level 1, HP 160, ATK 16, Sp.ATK 14, Mana 70, Def 20, SPD 9 และไม่สวมใส่อุปกรณ์
+ */

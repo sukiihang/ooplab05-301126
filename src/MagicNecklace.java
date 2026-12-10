@@ -60,3 +60,10 @@ public class MagicNecklace implements Necklace{
         return this.spbonusspATK;
     }
 }
+
+/*
+ * MagicNecklace(String name, double bonusHP, double bonusATK, double bonusSPATK, double bonusMana, double bonusDef, double bonusSPD, double spbonusspATK)
+ * Preconditions - name != null และค่าโบนัสทุกตัว >= 0
+ * Postconditions - สร้างออบเจกต์ MagicNecklace ใหม่พร้อมค่าโบนัสตามพารามิเตอร์ที่ระบุ
+ * Side Effects - ไม่มี
+ */

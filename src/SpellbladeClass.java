@@ -205,3 +205,9 @@ public class SpellbladeClass implements Spellblade{
     }
 }
 
+/*
+ * SpellbladeClass()
+ * Preconditions - ไม่มี
+ * Postconditions - สร้างออบเจกต์ SpellbladeClass ใหม่
+ * Side Effects - กำหนดค่าเริ่มต้น Level 1, HP 110, ATK 16, Sp.ATK 16, Mana 75, Def 12, SPD 16 และไม่สวมใส่อุปกรณ์
+ */

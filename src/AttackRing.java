@@ -60,3 +60,10 @@ public class AttackRing implements Ring{
         return this.spbonusATK;
     }
 }
+
+/*
+ * AttackRing(String name, double bonusHP, double bonusATK, double bonusSpATK, double bonusMana, double bonusDef, double bonusSPD, double spbonusATK)
+ * Preconditions - name != null และค่าโบนัสทุกตัว >= 0
+ * Postconditions - สร้างออบเจกต์ AttackRing ใหม่พร้อมค่าโบนัสตามพารามิเตอร์ที่ระบุ
+ * Side Effects - ไม่มี
+ */

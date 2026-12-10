@@ -205,3 +205,10 @@ public class MageClass implements Mage{
         IO.println("armor break");
     }
 }
+
+/*
+ * MageClass()
+ * Preconditions - ไม่มี
+ * Postconditions - สร้างออบเจกต์ MageClass ใหม่
+ * Side Effects - กำหนดค่าเริ่มต้น Level 1, HP 90, ATK 10, Sp.ATK 25, Mana 100, Def 8, SPD 14 และไม่สวมใส่อุปกรณ์
+ */

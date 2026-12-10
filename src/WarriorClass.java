@@ -205,3 +205,15 @@ public class WarriorClass implements Warrior{
         IO.println("buff");
     }
 }
+
+/*
+ * quickStrike(Character target)
+ * Preconditions - target != null
+ * Postconditions - ไม่มี (void)
+ * Side Effects - หาก Mana >= 6 จะลด Mana 6, สร้างดาเมจ (ATK * 1.1) + SPD ให้ target และพิมพ์ "quickStrike" (หาก Mana ไม่พอจะพิมพ์ "Not enough Mana")
+ *
+ * doubleslash(Character target)
+ * Preconditions - target != null
+ * Postconditions - ไม่มี (void)
+ * Side Effects - หาก Mana >= 10 จะลด Mana 10, สร้างดาเมจ ATK * 2.2 ให้ target และพิมพ์ "doubleslash" (หาก Mana ไม่พอจะพิมพ์ "Not enough Mana")
+ */
